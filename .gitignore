@@ -1,0 +1,10 @@
+.pytest_cache/
+__pycache__/
+.venv/
+.idea/
+.env
+*.py[cod]
+*.log
+*.png
+logs/*
+!logs/.gitkeep
